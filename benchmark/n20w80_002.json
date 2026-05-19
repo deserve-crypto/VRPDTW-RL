@@ -1,0 +1,212 @@
+{
+ "0": {
+  "nodeType": 1,
+  "latDeg": 0.0,
+  "lonDeg": 0.0,
+  "demand": 0.0,
+  "eTW": 0.0,
+  "lTW": 0.0,
+  "service_time": 0.0,
+  "drone_enable": 0
+ },
+ "1": {
+  "nodeType": 0,
+  "latDeg": 17.0,
+  "lonDeg": 30.0,
+  "demand": 0.0,
+  "eTW": 0.0,
+  "lTW": 15.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "2": {
+  "nodeType": 0,
+  "latDeg": 34.0,
+  "lonDeg": 1.0,
+  "demand": 0.0,
+  "eTW": 345.0,
+  "lTW": 406.0,
+  "service_time": 0.0,
+  "drone_enable": 0
+ },
+ "3": {
+  "nodeType": 0,
+  "latDeg": 42.0,
+  "lonDeg": 2.0,
+  "demand": 0.0,
+  "eTW": 22.0,
+  "lTW": 148.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "4": {
+  "nodeType": 0,
+  "latDeg": 33.0,
+  "lonDeg": 47.0,
+  "demand": 0.0,
+  "eTW": 95.0,
+  "lTW": 218.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "5": {
+  "nodeType": 0,
+  "latDeg": 35.0,
+  "lonDeg": 3.0,
+  "demand": 0.0,
+  "eTW": 81.0,
+  "lTW": 146.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "6": {
+  "nodeType": 0,
+  "latDeg": 8.0,
+  "lonDeg": 7.0,
+  "demand": 0.0,
+  "eTW": 0.0,
+  "lTW": 94.0,
+  "service_time": 0.0,
+  "drone_enable": 0
+ },
+ "7": {
+  "nodeType": 0,
+  "latDeg": 49.0,
+  "lonDeg": 49.0,
+  "demand": 0.0,
+  "eTW": 206.0,
+  "lTW": 323.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "8": {
+  "nodeType": 0,
+  "latDeg": 3.0,
+  "lonDeg": 26.0,
+  "demand": 0.0,
+  "eTW": 275.0,
+  "lTW": 355.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "9": {
+  "nodeType": 0,
+  "latDeg": 3.0,
+  "lonDeg": 20.0,
+  "demand": 0.0,
+  "eTW": 0.0,
+  "lTW": 99.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "10": {
+  "nodeType": 0,
+  "latDeg": 48.0,
+  "lonDeg": 18.0,
+  "demand": 0.0,
+  "eTW": 38.0,
+  "lTW": 182.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "11": {
+  "nodeType": 0,
+  "latDeg": 46.0,
+  "lonDeg": 47.0,
+  "demand": 0.0,
+  "eTW": 159.0,
+  "lTW": 217.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "12": {
+  "nodeType": 0,
+  "latDeg": 18.0,
+  "lonDeg": 35.0,
+  "demand": 0.0,
+  "eTW": 0.0,
+  "lTW": 35.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "13": {
+  "nodeType": 0,
+  "latDeg": 6.0,
+  "lonDeg": 25.0,
+  "demand": 0.0,
+  "eTW": 23.0,
+  "lTW": 57.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "14": {
+  "nodeType": 0,
+  "latDeg": 40.0,
+  "lonDeg": 22.0,
+  "demand": 0.0,
+  "eTW": 148.0,
+  "lTW": 291.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "15": {
+  "nodeType": 0,
+  "latDeg": 27.0,
+  "lonDeg": 21.0,
+  "demand": 0.0,
+  "eTW": 54.0,
+  "lTW": 192.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "16": {
+  "nodeType": 0,
+  "latDeg": 16.0,
+  "lonDeg": 27.0,
+  "demand": 0.0,
+  "eTW": 0.0,
+  "lTW": 13.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "17": {
+  "nodeType": 0,
+  "latDeg": 28.0,
+  "lonDeg": 1.0,
+  "demand": 0.0,
+  "eTW": 67.0,
+  "lTW": 133.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "18": {
+  "nodeType": 0,
+  "latDeg": 16.0,
+  "lonDeg": 30.0,
+  "demand": 0.0,
+  "eTW": 139.0,
+  "lTW": 200.0,
+  "service_time": 0.0,
+  "drone_enable": 0
+ },
+ "19": {
+  "nodeType": 0,
+  "latDeg": 34.0,
+  "lonDeg": 48.0,
+  "demand": 0.0,
+  "eTW": 133.0,
+  "lTW": 216.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ },
+ "20": {
+  "nodeType": 0,
+  "latDeg": 44.0,
+  "lonDeg": 45.0,
+  "demand": 0.0,
+  "eTW": 327.0,
+  "lTW": 406.0,
+  "service_time": 0.0,
+  "drone_enable": 1
+ }
+}
