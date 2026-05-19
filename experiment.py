@@ -21,7 +21,7 @@ spec.loader.exec_module(RL_PLS_MOEA)
 
 from pymoo.indicators.hv import HV
 
-plt.rcParams['font.sans-serif'] = ['SimHei']
+plt.rcParams['font.sans-serif'] = ['PingFang SC', 'STHeiti', 'SimHei', 'Arial Unicode MS']
 plt.rcParams['axes.unicode_minus'] = False
 
 def convert_to_two_lists(array):
